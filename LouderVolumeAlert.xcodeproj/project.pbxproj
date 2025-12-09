@@ -10,9 +10,22 @@
 		D2F8381A2EE88D7300F261BD /* LouderVolumeAlert.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LouderVolumeAlert.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		D2F8383A2EE8B14300F261BD /* Exceptions for "LouderVolumeAlert" folder in "LouderVolumeAlert" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = D2F838192EE88D7300F261BD /* LouderVolumeAlert */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		D2F8381C2EE88D7300F261BD /* LouderVolumeAlert */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D2F8383A2EE8B14300F261BD /* Exceptions for "LouderVolumeAlert" folder in "LouderVolumeAlert" target */,
+			);
 			path = LouderVolumeAlert;
 			sourceTree = "<group>";
 		};
